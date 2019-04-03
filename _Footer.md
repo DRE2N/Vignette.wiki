@@ -1,0 +1,1 @@
+Wiki: © 2019 Daniel Saukel, licensed under [CC BY-SA](http://creativecommons.org/licenses/by-sa/3.0/legalcode)

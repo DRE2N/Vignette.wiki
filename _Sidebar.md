@@ -10,4 +10,5 @@
 * [Layout](layout)
 * [Component](component)
 * [ContextModifier](contextmodifier)
+* [StatusModifier](statusmodifier)
 * [Request](request)
